@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для мамы Анастасии 💗</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #fff0f6, #ffd6e7, #ffe8f1);
+    color: #87375c;
+    overflow-x: hidden;
+}
+
+/* Фон */
+
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    color: #ff8fbd;
+    opacity: 0.4;
+    animation: float 8s infinite ease-in-out;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-40px) rotate(15deg);
+    }
+}
+
+/* Навигация */
+
+nav {
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 900px;
+    padding: 15px 25px;
+    border-radius: 50px;
+    background: rgba(255,255,255,0.65);
+    backdrop-filter: blur(15px);
+    border: 1px solid white;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    z-index: 100;
+    box-shadow: 0 5px 30px #f6a8cb44;
+}
+
+nav a {
+    color: #a43c6c;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff3f91;
+    transform: scale(1.1);
+}
+
+/* Главный экран */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px 50px;
+    position: relative;
+}
+
+.hero .subtitle {
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    color: #b84c7d;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(70px, 12vw, 150px);
+    color: #c13c7c;
+    text-shadow: 0 5px 30px #ffb7d5;
+    animation: appear 2s ease;
+}
+
+.hero h2 {
+    font-family: 'Comfortaa', sans-serif;
+    font-size: clamp(18px, 4vw, 30px);
+    margin-top: 20px;
+    color: #a83c6d;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 25px auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hero .heart-big {
+    font-size: 55px;
+    animation: pulse 2s infinite;
+    margin-top: 20px;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Кнопка */
+
+.button {
+    display: inline-block;
+    padding: 16px 35px;
+    background: linear-gradient(135deg, #ff83b5, #d94d8d);
+    color: white;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 10px 30px #ec8bb766;
+    margin-top: 20px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px #ec8bb799;
+}
+
+/* Секции */
+
+section {
+    padding: 90px 20px;
+}
+
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(45px, 7vw, 75px);
+    text-align: center;
+    margin-bottom: 50px;
+    color: #c13c7c;
+}
+
+/* Карточки */
+
+.cards {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: rgba(255,255,255,0.65);
+    backdrop-filter: blur(10px);
+    border: 1px solid white;
+    border-radius: 30px;
+    padding: 35px;
+    text-align: center;
+    transition: 0.4s;
+    box-shadow: 0 10px 30px #e99bbb22;
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 20px 40px #e99bbb55;
+}
+
+.card .emoji {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 21px;
+    margin-bottom: 15px;
+    color: #b43c74;
+}
+
+.card p {
+    line-height: 1.8;
+    font-size: 15px;
+    color: #874563;
+}
+
+/* Комплименты */
+
+.compliments {
+    max-width: 850px;
+    margin: auto;
+}
+
+.compliment {
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.6);
+    border: 1px solid white;
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.8;
+    transition: 0.3s;
+}
+
+.compliment:hover {
+    background: #fff;
+    transform: scale(1.03);
+}
+
+/* Письмо */
+
+.letter {
+    max-width: 850px;
+    margin: auto;
+    padding: 50px;
+    background: rgba(255,255,255,0.7);
+    border: 2px solid #fff;
+    border-radius: 40px;
+    text-align: center;
+    box-shadow: 0 15px 50px #e9a3c444;
+}
+
+.letter h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    margin-bottom: 25px;
+    color: #c13c7c;
+}
+
+.letter p {
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+/* Сюрприз */
+
+.surprise {
+    text-align: center;
+}
+
+#message {
+    display: none;
+    max-width: 700px;
+    margin: 30px auto;
+    font-family: 'Great Vibes', cursive;
+    font-size: 45px;
+    color: #c13c7c;
+    animation: appear 1s;
+}
+
+/* Подвал */
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 16px;
+    background: rgba(255,255,255,0.3);
+}
+
+footer span {
+    color: #ff3f91;
+}
+
+/* Мобильная версия */
+
+@media(max-width: 600px) {
+    nav {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .card {
+        padding: 25px;
+    }
+
+    .letter {
+        padding: 25px;
+    }
+
+    .letter h2 {
+        font-size: 45px;
+    }
+
+    .letter p {
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background" id="background"></div>
+
+<nav>
+    <a href="#home">Главная</a>
+    <a href="#talents">Таланты</a>
+    <a href="#compliments">Комплименты</a>
+    <a href="#letter">Послание</a>
+</nav>
+
+<!-- Главная -->
+
+<header class="hero" id="home">
+
+    <div class="subtitle">♡ С ДНЁМ МАМЫ ♡</div>
+
+    <h1>Анастасия</h1>
+
+    <h2>Ты — наше вдохновение 💗</h2>
+
+    <p>
+        Самая добрая, талантливая, красивая,
+        заботливая и невероятная мама!
+        Сегодня этот маленький сайт создан
+        специально для тебя, чтобы напомнить,
+        насколько сильно мы тебя любим.
+    </p>
+
+    <div class="heart-big">💗</div>
+
+    <a href="#talents" class="button">Узнать, какая ты прекрасная</a>
+
+</header>
+
+<!-- Таланты -->
+
+<section id="talents">
+
+    <h2 class="section-title">Твои таланты бесконечны ✨</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">🍰</div>
+            <h3>Ты потрясающе готовишь!</h3>
+            <p>
+                Твои блюда — это настоящая любовь.
+                Всё, что ты готовишь, получается
+                невероятно вкусным.
+                С тобой даже обычный ужин
+                превращается в праздник!
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🌸</div>
+            <h3>Ты создаёшь красоту</h3>
+            <p>
+                Ты рисуешь сакральную геометрию,
+                создавая удивительные картины,
+                наполненные гармонией, смыслом,
+                красотой и особой энергией.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎨</div>
+            <h3>Ты — арт-терапевт</h3>
+            <p>
+                Ты помогаешь людям раскрывать себя,
+                выражать чувства через творчество,
+                находить спокойствие, гармонию
+                и внутреннюю красоту.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">✨</div>
+            <h3>Ты практикуешь теттахилинг</h3>
+            <p>
+                Ты помогаешь людям смотреть
+                на жизнь с любовью, находить
+                внутренний баланс, верить в себя
+                и открывать новые возможности.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎤</div>
+            <h3>Ты невероятно красиво поёшь!</h3>
+            <p>
+                Твой голос — словно музыка для души.
+                Когда ты поёшь, всё вокруг становится
+                теплее, красивее и добрее.
+                Твой голос невозможно забыть!
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">💖</div>
+            <h3>Ты просто замечательная!</h3>
+            <p>
+                Ты умеешь поддерживать, вдохновлять,
+                любить и дарить тепло.
+                Ты не просто мама —
+                ты самый дорогой человек!
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Комплименты -->
+
+<section id="compliments">
+
+    <h2 class="section-title">Самые тёплые слова для тебя 💕</h2>
+
+    <div class="compliments">
+
+        <div class="compliment">
+            🌷 Ты невероятно красивая — и внешне, и душой.
+        </div>
+
+        <div class="compliment">
+            💗 Твоя улыбка способна сделать даже самый плохой день прекрасным.
+        </div>
+
+        <div class="compliment">
+            ✨ Ты талантлива настолько, что восхищаться тобой можно бесконечно.
+        </div>
+
+        <div class="compliment">
+            🌸 Ты умеешь создавать уют, любовь и счастье вокруг себя.
+        </div>
+
+        <div class="compliment">
+            🎶 Твой голос прекрасен, а твоя душа звучит ещё красивее.
+        </div>
+
+        <div class="compliment">
+            🥰 Ты самая заботливая, добрая и любящая мама на свете.
+        </div>
+
+        <div class="compliment">
+            💫 Ты делаешь мир лучше просто тем, что ты в нём есть.
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Послание -->
+
+<section id="letter">
+
+    <div class="letter">
+
+        <h2>Мама, спасибо тебе! 💗</h2>
+
+        <p>
+            Спасибо за твою любовь, заботу,
+            доброту, поддержку и за все моменты,
+            когда ты была рядом.
+        </p>
+
+        <p>
+            Спасибо за вкусную еду, за твою улыбку,
+            за красивые песни, за твоё творчество
+            и за то, что ты умеешь дарить людям свет.
+        </p>
+
+        <p>
+            Ты невероятный человек.
+            Я желаю тебе бесконечного счастья,
+            здоровья, вдохновения, исполнения мечт,
+            радости в каждом дне и как можно
+            больше поводов улыбаться.
+        </p>
+
+        <p>
+            Пусть вся любовь и добро, которые
+            ты даришь этому миру, возвращаются
+            к тебе в тысячу раз больше!
+        </p>
+
+        <h2>Я тебя очень люблю! ❤️</h2>
+
+    </div>
+
+</section>
+
+<!-- Сюрприз -->
+
+<section class="surprise">
+
+    <h2 class="section-title">И ещё кое-что...</h2>
+
+    <button class="button" onclick="showSurprise()">
+        Нажми на меня 💌
+    </button>
+
+    <div id="message">
+        Ты — самое прекрасное чудо в моей жизни!
+        <br>
+        Спасибо, что ты моя мама! 💗
+    </div>
+
+</section>
+
+<footer>
+    Создано с бесконечной любовью для мамы Анастасии
+    <br><br>
+    <span>♡ Ты — наше счастье ♡</span>
+</footer>
+
+<script>
+
+// Создание плавающих сердечек
+
+const background = document.getElementById("background");
+
+const symbols = ["♡", "♥", "✿", "✨", "🌸"];
+
+for (let i = 0; i < 35; i++) {
+
+    let heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML = symbols[
+        Math.floor(Math.random() * symbols.length)
+    ];
+
+    heart.style.left = Math.random() * 100 + "%";
+    heart.style.top = Math.random() * 100 + "%";
+    heart.style.fontSize = (15 + Math.random() * 35) + "px";
+    heart.style.animationDelay = Math.random() * 8 + "s";
+    heart.style.animationDuration = (5 + Math.random() * 10) + "s";
+
+    background.appendChild(heart);
+}
+
+// Сюрприз
+
+function showSurprise() {
+
+    const message = document.getElementById("message");
+
+    message.style.display = "block";
+
+    // Создание сердечек при нажатии
+
+    for (let i = 0; i < 25; i++) {
+
+        let heart = document.createElement("div");
+
+        heart.innerHTML = "💗";
+
+        heart.style.position = "fixed";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.top = "100vh";
+        heart.style.fontSize = "25px";
+        heart.style.zIndex = "999";
+        heart.style.pointerEvents = "none";
+        heart.style.transition = "transform 3s, opacity 3s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.style.transform =
+                `translateY(-110vh) rotate(${Math.random() * 360}deg)`;
+
+            heart.style.opacity = "0";
+        }, 100);
+
+        setTimeout(() => heart.remove(), 3500);
+    }
+
+}
+
+</script>
+
+</body>
+</html>
